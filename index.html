@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Certo – The all-in-one project management platform that helps teams ship faster, smarter, and together." />
+  <title>Certo – Smarter Project Management</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+  <!-- Bootstrap Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header>
+    <nav class="navbar-certo navbar navbar-expand-lg">
+      <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#hero">Certo<span>.</span></a>
+
+        <!-- Toggler (mobile) -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <!-- Nav items -->
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav mx-auto gap-1">
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#how-it-works">How it Works</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+            <a href="#" class="nav-link fw-semibold">Log in</a>
+            <a href="#cta" class="btn-primary-certo">Get Started <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+  <!-- ===================== END NAVBAR ===================== -->
+
+
+  <main>
+
+    <!-- ===================== HERO SECTION START ===================== -->
+    <section id="hero">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+
+          <!-- Left: Copy -->
+          <div class="col-lg-6">
+            <div class="hero-badge">
+              <span class="dot"></span> Now in Public Beta — Free to try
+            </div>
+
+            <h1>
+              Manage Projects<br />
+              With <span class="highlight">Certainty</span><br />
+              &amp; Confidence
+            </h1>
+
+            <p class="lead">
+              Certo brings your team, tasks, and tools into one powerful workspace.
+              Plan, track, and deliver — without the chaos.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#cta" class="btn-white-certo">
+                Start for Free <i class="bi bi-arrow-right-circle"></i>
+              </a>
+              <a href="#how-it-works" class="btn-outline-certo" style="border-color:rgba(255,255,255,.3);color:rgba(255,255,255,.85);">
+                <i class="bi bi-play-circle"></i> Watch Demo
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <h3>12K+</h3>
+                <p>Active Teams</p>
+              </div>
+              <div class="hero-stat">
+                <h3>98%</h3>
+                <p>Satisfaction Rate</p>
+              </div>
+              <div class="hero-stat">
+                <h3>3.4M</h3>
+                <p>Tasks Completed</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Hero image mock -->
+          <div class="col-lg-6 position-relative">
+            <div class="hero-img-wrap">
+              <!-- Placeholder dashboard image via SVG -->
+              <svg viewBox="0 0 680 440" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;background:#1A2C40;border-radius:16px;">
+                <!-- Top bar -->
+                <rect x="0" y="0" width="680" height="52" fill="#0D1B2A"/>
+                <circle cx="22" cy="26" r="6" fill="#FF5F57"/>
+                <circle cx="40" cy="26" r="6" fill="#FEBC2E"/>
+                <circle cx="58" cy="26" r="6" fill="#28C840"/>
+                <text x="90" y="32" font-family="sans-serif" font-size="13" fill="rgba(255,255,255,.5)">Certo Dashboard</text>
+                <!-- Sidebar -->
+                <rect x="0" y="52" width="160" height="388" fill="#162130"/>
+                <rect x="14" y="76" width="132" height="36" rx="8" fill="#0A6CFF"/>
+                <rect x="14" y="124" width="100" height="12" rx="4" fill="rgba(255,255,255,.12)"/>
+                <rect x="14" y="148" width="120" height="12" rx="4" fill="rgba(255,255,255,.08)"/>
+                <rect x="14" y="172" width="90" height="12" rx="4" fill="rgba(255,255,255,.08)"/>
+                <rect x="14" y="196" width="110" height="12" rx="4" fill="rgba(255,255,255,.08)"/>
+                <!-- Main area -->
+                <rect x="172" y="64" width="490" height="60" rx="10" fill="#1E3250"/>
+                <rect x="186" y="78" width="140" height="12" rx="4" fill="rgba(255,255,255,.3)"/>
+                <rect x="186" y="98" width="80" height="8" rx="3" fill="rgba(255,255,255,.15)"/>
+                <!-- Cards row -->
+                <rect x="172" y="140" width="148" height="90" rx="10" fill="#1E3250"/>
+                <rect x="332" y="140" width="148" height="90" rx="10" fill="#1E3250"/>
+                <rect x="492" y="140" width="168" height="90" rx="10" fill="#1E3250"/>
+                <rect x="186" y="155" width="70" height="8" rx="3" fill="rgba(255,255,255,.2)"/>
+                <text x="186" y="200" font-family="sans-serif" font-size="24" font-weight="bold" fill="white">24</text>
+                <rect x="346" y="155" width="80" height="8" rx="3" fill="rgba(255,255,255,.2)"/>
+                <text x="346" y="200" font-family="sans-serif" font-size="24" font-weight="bold" fill="#4FFFB0">98%</text>
+                <rect x="506" y="155" width="90" height="8" rx="3" fill="rgba(255,255,255,.2)"/>
+                <text x="506" y="200" font-family="sans-serif" font-size="24" font-weight="bold" fill="#FBBF24">12</text>
+                <!-- Task list area -->
+                <rect x="172" y="248" width="308" height="168" rx="10" fill="#1E3250"/>
+                <rect x="186" y="263" width="100" height="10" rx="3" fill="rgba(255,255,255,.3)"/>
+                <rect x="186" y="288" width="280" height="18" rx="5" fill="rgba(255,255,255,.08)"/>
+                <rect x="186" y="318" width="280" height="18" rx="5" fill="rgba(255,255,255,.08)"/>
+                <rect x="186" y="348" width="280" height="18" rx="5" fill="rgba(255,255,255,.08)"/>
+                <rect x="186" y="378" width="180" height="18" rx="5" fill="rgba(255,255,255,.06)"/>
+                <circle cx="202" cy="297" r="5" fill="#4FFFB0"/>
+                <circle cx="202" cy="327" r="5" fill="#0A6CFF"/>
+                <circle cx="202" cy="357" r="5" fill="#FBBF24"/>
+                <!-- Progress area -->
+                <rect x="492" y="248" width="168" height="168" rx="10" fill="#1E3250"/>
+                <rect x="506" y="263" width="80" height="10" rx="3" fill="rgba(255,255,255,.3)"/>
+                <!-- Progress bar items -->
+                <rect x="506" y="290" width="140" height="8" rx="3" fill="rgba(255,255,255,.08)"/>
+                <rect x="506" y="290" width="112" height="8" rx="3" fill="#0A6CFF"/>
+                <rect x="506" y="314" width="140" height="8" rx="3" fill="rgba(255,255,255,.08)"/>
+                <rect x="506" y="314" width="80" height="8" rx="3" fill="#4FFFB0"/>
+                <rect x="506" y="338" width="140" height="8" rx="3" fill="rgba(255,255,255,.08)"/>
+                <rect x="506" y="338" width="120" height="8" rx="3" fill="#FBBF24"/>
+                <rect x="506" y="362" width="140" height="8" rx="3" fill="rgba(255,255,255,.08)"/>
+                <rect x="506" y="362" width="40" height="8" rx="3" fill="#FF6B35"/>
+              </svg>
+            </div>
+
+            <!-- Floating cards -->
+            <div class="hero-float-card card-top">
+              <div class="icon-wrap" style="background:#EBF2FF;">✅</div>
+              <span>Sprint completed!</span>
+            </div>
+            <div class="hero-float-card card-bottom">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div style="width:8px;height:8px;background:#4FFFB0;border-radius:50%;"></div>
+                <span>4 members online</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ===================== HERO SECTION END ===================== -->
+
+
+    <!-- ===================== BRANDS SECTION START ===================== -->
+    <section id="brands">
+      <div class="container text-center">
+        <p class="brands-label">Trusted by teams at</p>
+        <div class="brands-row">
+          <span class="brand-logo">Nexora</span>
+          <span class="brand-logo">Cloudify</span>
+          <span class="brand-logo">PivotHQ</span>
+          <span class="brand-logo">Zenlabs</span>
+          <span class="brand-logo">Voxera</span>
+          <span class="brand-logo">ShiftIO</span>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== BRANDS SECTION END ===================== -->
+
+
+    <!-- ===================== FEATURES SECTION START ===================== -->
+    <section id="features">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-7">
+            <span class="section-label">Core Features</span>
+            <h2 class="section-title">Everything your team needs to ship faster</h2>
+            <p class="section-subtitle mx-auto">
+              From task boards to real-time collaboration, Certo gives you the tools
+              to keep every project on track.
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="row g-4">
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="feature-card">
+              <div class="feature-icon">📋</div>
+              <h4>Smart Task Boards</h4>
+              <p>Drag-and-drop kanban boards that adapt to your workflow — from sprints to backlogs and everything in between.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="feature-card">
+              <div class="feature-icon">📊</div>
+              <h4>Real-time Analytics</h4>
+              <p>Live dashboards that surface burndown charts, velocity metrics, and bottleneck alerts before they become problems.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="feature-card">
+              <div class="feature-icon">🤝</div>
+              <h4>Team Collaboration</h4>
+              <p>Comment threads, @mentions, file attachments, and reactions — all right inside the task where context lives.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="feature-card">
+              <div class="feature-icon">🔔</div>
+              <h4>Smart Notifications</h4>
+              <p>Intelligent alerts that notify the right people at the right time — without spamming everyone on every update.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="feature-card">
+              <div class="feature-icon">🔗</div>
+              <h4>Third-Party Integrations</h4>
+              <p>Connect Slack, GitHub, Figma, Jira, and 50+ other tools to centralize your entire workflow in one place.</p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="feature-card">
+              <div class="feature-icon">🔒</div>
+              <h4>Enterprise Security</h4>
+              <p>SOC 2 Type II certified, end-to-end encryption, SSO, audit logs, and granular role-based access control.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ===================== FEATURES SECTION END ===================== -->
+
+
+    <!-- ===================== HOW IT WORKS SECTION START ===================== -->
+    <section id="how-it-works">
+      <div class="container">
+
+        <div class="row gy-5 align-items-center">
+
+          <!-- Left: Steps -->
+          <div class="col-lg-5">
+            <span class="section-label">How It Works</span>
+            <h2 class="section-title">Up and running in minutes, not days</h2>
+            <p class="section-subtitle mb-5">
+              Getting started with Certo is simple. No complex setup, no IT ticket required.
+            </p>
+
+            <div class="step-item">
+              <div class="step-num">1</div>
+              <div class="step-content">
+                <h4>Create Your Workspace</h4>
+                <p>Sign up for free, set up your workspace, and invite your teammates — takes under 2 minutes.</p>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">2</div>
+              <div class="step-content">
+                <h4>Build Your First Board</h4>
+                <p>Choose from 20+ templates or start from scratch. Add tasks, assign owners, and set due dates.</p>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">3</div>
+              <div class="step-content">
+                <h4>Track Progress in Real Time</h4>
+                <p>Watch your board fill with green as tasks move to done. Use reports to celebrate wins and fix bottlenecks.</p>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">4</div>
+              <div class="step-content">
+                <h4>Scale Across Your Organization</h4>
+                <p>Connect teams, departments, and portfolios into one unified view of work across your whole company.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Screenshot illustration -->
+          <div class="col-lg-7">
+            <div class="how-img-wrap">
+              <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;background:#F4F7FB;border-radius:16px;">
+                <!-- Header bar -->
+                <rect x="0" y="0" width="640" height="48" fill="#0A6CFF" rx="16 16 0 0"/>
+                <text x="24" y="29" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">🚀 Q2 Product Launch — Sprint 5</text>
+                <rect x="540" y="14" width="80" height="20" rx="10" fill="rgba(255,255,255,.2)"/>
+                <text x="555" y="27" font-family="sans-serif" font-size="11" fill="white">+ Add task</text>
+                <!-- Columns -->
+                <!-- TO DO col -->
+                <rect x="16" y="64" width="180" height="24" rx="6" fill="#DDE3EE"/>
+                <text x="28" y="80" font-family="sans-serif" font-size="12" font-weight="bold" fill="#6B7A8D">TO DO  5</text>
+                <rect x="16" y="96" width="180" height="64" rx="8" fill="white"/>
+                <rect x="16" y="168" width="180" height="64" rx="8" fill="white"/>
+                <rect x="16" y="240" width="180" height="64" rx="8" fill="white"/>
+                <text x="30" y="120" font-family="sans-serif" font-size="11" fill="#0D1B2A">Redesign onboarding flow</text>
+                <rect x="30" y="128" width="60" height="14" rx="4" fill="#EBF2FF"/>
+                <text x="36" y="139" font-family="sans-serif" font-size="9" fill="#0A6CFF">Design</text>
+                <text x="30" y="192" font-family="sans-serif" font-size="11" fill="#0D1B2A">Write API documentation</text>
+                <rect x="30" y="200" width="60" height="14" rx="4" fill="#FEF3C7"/>
+                <text x="36" y="211" font-family="sans-serif" font-size="9" fill="#D97706">Backend</text>
+                <text x="30" y="264" font-family="sans-serif" font-size="11" fill="#0D1B2A">Set up CI/CD pipeline</text>
+                <rect x="30" y="272" width="60" height="14" rx="4" fill="#DCFCE7"/>
+                <text x="36" y="283" font-family="sans-serif" font-size="9" fill="#16A34A">DevOps</text>
+                <!-- IN PROGRESS col -->
+                <rect x="212" y="64" width="180" height="24" rx="6" fill="#DBEAFE"/>
+                <text x="224" y="80" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">IN PROGRESS  3</text>
+                <rect x="212" y="96" width="180" height="64" rx="8" fill="white" style="filter:drop-shadow(0 2px 8px rgba(10,108,255,.12))"/>
+                <rect x="212" y="168" width="180" height="64" rx="8" fill="white"/>
+                <text x="226" y="120" font-family="sans-serif" font-size="11" fill="#0D1B2A">Mobile push notifications</text>
+                <rect x="226" y="128" width="110" height="7" rx="3" fill="#EBF2FF"/>
+                <rect x="226" y="128" width="77" height="7" rx="3" fill="#0A6CFF"/>
+                <text x="226" y="192" font-family="sans-serif" font-size="11" fill="#0D1B2A">Dashboard analytics UI</text>
+                <!-- REVIEW col -->
+                <rect x="408" y="64" width="180" height="24" rx="6" fill="#FEF3C7"/>
+                <text x="420" y="80" font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400E">IN REVIEW  2</text>
+                <rect x="408" y="96" width="180" height="64" rx="8" fill="white"/>
+                <text x="422" y="120" font-family="sans-serif" font-size="11" fill="#0D1B2A">Payment integration</text>
+                <!-- DONE col -->
+                <rect x="16" y="322" width="572" height="12" rx="4" fill="rgba(10,108,255,.06)"/>
+                <text x="24" y="352" font-family="sans-serif" font-size="11" fill="#6B7A8D">✅  8 tasks completed this sprint</text>
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ===================== HOW IT WORKS SECTION END ===================== -->
+
+
+    <!-- ===================== TESTIMONIALS SECTION START ===================== -->
+    <section id="testimonials">
+      <div class="container">
+
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-7">
+            <span class="section-label" style="background:rgba(255,255,255,.1);color:rgba(255,255,255,.8);">Customer Reviews</span>
+            <h2 class="section-title text-white">Teams love using Certo</h2>
+            <p class="section-subtitle mx-auto" style="color:rgba(255,255,255,.6);">
+              Don't just take our word for it — here's what real teams are saying.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Certo completely replaced our messy spreadsheet-and-Slack combo. Now our whole team sees exactly where every project stands, and we haven't missed a deadline in two months."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">SA</div>
+                <div class="author-info">
+                  <strong>Sara Ahmed</strong>
+                  <span>Product Manager, Nexora</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"The analytics dashboard alone is worth it. I can spot a sprint bottleneck before it becomes a fire drill. My engineering team went from skeptical to obsessed within a week."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">JR</div>
+                <div class="author-info">
+                  <strong>James Rodriguez</strong>
+                  <span>Engineering Lead, PivotHQ</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"We tried six tools before Certo. This is the first one our non-technical team members actually enjoy using. Onboarding was a breeze and support is incredibly responsive."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">LK</div>
+                <div class="author-info">
+                  <strong>Leila Karimi</strong>
+                  <span>Operations Director, Zenlabs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"The GitHub and Slack integrations mean our devs never have to leave Certo during a sprint. Context switching dropped dramatically and velocity went up 30% in the first month."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">TN</div>
+                <div class="author-info">
+                  <strong>Tom Nguyen</strong>
+                  <span>CTO, ShiftIO</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"As a remote-first company, real-time collaboration was non-negotiable. Certo nails it — threaded comments, file attachments, @mentions all in context. It's genuinely delightful."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">MP</div>
+                <div class="author-info">
+                  <strong>Maria Patel</strong>
+                  <span>Head of Design, Voxera</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Rolled out Certo to 200 people in one afternoon. IT loved how easy SSO was to configure, and leadership loved the portfolio-level dashboards. Two groups, zero complaints."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">AO</div>
+                <div class="author-info">
+                  <strong>Amir Okafor</strong>
+                  <span>VP Engineering, Cloudify</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ===================== TESTIMONIALS SECTION END ===================== -->
+
+
+    <!-- ===================== PRICING SECTION START ===================== -->
+    <section id="pricing">
+      <div class="container">
+
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-7">
+            <span class="section-label">Pricing</span>
+            <h2 class="section-title">Simple, transparent pricing</h2>
+            <p class="section-subtitle mx-auto">
+              Start free forever. Upgrade when your team is ready to scale. No hidden fees.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+          <!-- Starter Plan -->
+          <div class="col-md-6 col-lg-4">
+            <div class="pricing-card">
+              <p class="pricing-plan">Starter</p>
+              <div class="pricing-price">
+                <sup>$</sup>0<span>/mo</span>
+              </div>
+              <p class="pricing-desc">Perfect for individuals and small teams just getting started.</p>
+              <ul class="pricing-features">
+                <li><span class="check"><i class="bi bi-check"></i></span> Up to 5 team members</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> 3 active projects</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Basic kanban boards</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> 1 GB file storage</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Community support</li>
+              </ul>
+              <a href="#cta" class="pricing-btn">Get Started Free</a>
+            </div>
+          </div>
+
+          <!-- Pro Plan (Featured) -->
+          <div class="col-md-6 col-lg-4">
+            <div class="pricing-card featured">
+              <span class="pricing-badge">Most Popular</span>
+              <p class="pricing-plan">Pro</p>
+              <div class="pricing-price">
+                <sup>$</sup>18<span>/mo per user</span>
+              </div>
+              <p class="pricing-desc">For growing teams that need more power, integrations, and insights.</p>
+              <ul class="pricing-features">
+                <li><span class="check"><i class="bi bi-check"></i></span> Unlimited team members</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Unlimited projects</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Advanced analytics</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> All integrations</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> 50 GB file storage</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Priority email support</li>
+              </ul>
+              <a href="#cta" class="pricing-btn">Start Pro Trial</a>
+            </div>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div class="col-md-6 col-lg-4">
+            <div class="pricing-card">
+              <p class="pricing-plan">Enterprise</p>
+              <div class="pricing-price" style="font-size:2.2rem;">
+                Custom
+              </div>
+              <p class="pricing-desc">For large organizations that need security, compliance, and dedicated support.</p>
+              <ul class="pricing-features">
+                <li><span class="check"><i class="bi bi-check"></i></span> Everything in Pro</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> SSO / SAML</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Audit logs</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Custom roles & permissions</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> Dedicated CSM</li>
+                <li><span class="check"><i class="bi bi-check"></i></span> SLA guarantees</li>
+              </ul>
+              <a href="#cta" class="pricing-btn">Contact Sales</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ===================== PRICING SECTION END ===================== -->
+
+
+    <!-- ===================== FAQ SECTION START ===================== -->
+    <section id="faq">
+      <div class="container">
+
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-7 text-center">
+            <span class="section-label">FAQ</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle mx-auto">
+              Have a question? We probably have an answer. If not, reach out to our team.
+            </p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+
+            <!-- CSS-only accordion using hidden checkbox pattern -->
+
+            <div class="faq-item">
+              <input type="checkbox" class="faq-toggle" id="faq1" />
+              <label class="faq-question" for="faq1">
+                Is Certo really free to start?
+                <span class="faq-icon">+</span>
+              </label>
+              <div class="faq-answer">
+                Yes! Our Starter plan is free forever with no credit card required. You get 5 team members, 3 projects, and full access to our core features. Upgrade any time when you need more.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <input type="checkbox" class="faq-toggle" id="faq2" />
+              <label class="faq-question" for="faq2">
+                Can I migrate from Jira or Trello?
+                <span class="faq-icon">+</span>
+              </label>
+              <div class="faq-answer">
+                Absolutely. We have a one-click importer for Jira (CSV export), Trello (JSON export), Asana, and Monday.com. Your tasks, labels, assignees, and attachments all move over cleanly in minutes.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <input type="checkbox" class="faq-toggle" id="faq3" />
+              <label class="faq-question" for="faq3">
+                How does billing work for teams?
+                <span class="faq-icon">+</span>
+              </label>
+              <div class="faq-answer">
+                Pro is billed per active user per month. You only pay for users who log in during a billing cycle — seasonal workers or guests won't cost you anything when they're inactive. Annual billing saves 20%.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <input type="checkbox" class="faq-toggle" id="faq4" />
+              <label class="faq-question" for="faq4">
+                Is my data secure?
+                <span class="faq-icon">+</span>
+              </label>
+              <div class="faq-answer">
+                Security is foundational for us. Certo is SOC 2 Type II certified, all data is encrypted at rest (AES-256) and in transit (TLS 1.3), and we offer two-factor authentication, SSO, and granular audit logs on Enterprise plans.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <input type="checkbox" class="faq-toggle" id="faq5" />
+              <label class="faq-question" for="faq5">
+                Do you offer a discount for nonprofits or startups?
+                <span class="faq-icon">+</span>
+              </label>
+              <div class="faq-answer">
+                Yes! Verified nonprofits get 50% off any paid plan. Early-stage startups (under $1M ARR) can apply for our Startup Program for 6 months of Pro free. Contact our sales team to apply.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <input type="checkbox" class="faq-toggle" id="faq6" />
+              <label class="faq-question" for="faq6">
+                What integrations does Certo support?
+                <span class="faq-icon">+</span>
+              </label>
+              <div class="faq-answer">
+                We natively integrate with Slack, GitHub, GitLab, Figma, Google Drive, Notion, Zoom, HubSpot, Salesforce, and 50+ others via our integration marketplace. We also offer a full REST API and webhooks for custom connections.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- ===================== FAQ SECTION END ===================== -->
+
+
+    <!-- ===================== CTA SECTION START ===================== -->
+    <section id="cta">
+      <div class="container position-relative">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-7">
+            <span class="section-label" style="background:rgba(255,255,255,.15);color:rgba(255,255,255,.9);">Get Started Today</span>
+            <h2>Ready to ship with certainty?</h2>
+            <p>Join 12,000+ teams using Certo to plan smarter, collaborate better, and deliver on time — every time.</p>
+
+            <div class="cta-form justify-content-center">
+              <input type="email" class="cta-input" placeholder="Enter your work email" />
+              <button type="button" class="btn-white-certo">
+                Start for Free <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+
+            <p style="margin-top:16px;font-size:.82rem;color:rgba(255,255,255,.5);">
+              No credit card required &nbsp;·&nbsp; Free forever plan &nbsp;·&nbsp; Set up in 2 minutes
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== CTA SECTION END ===================== -->
+
+  </main>
+
+
+  <!-- ===================== FOOTER START ===================== -->
+  <footer>
+    <div class="container">
+      <div class="row gy-4">
+
+        <!-- Brand col -->
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand" href="#hero">Certo<span>.</span></a>
+          <p class="footer-desc">
+            The all-in-one project management platform built for teams that want to ship faster, smarter, and together.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="footer-social-link" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" class="footer-social-link" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Product links -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <p class="footer-heading">Product</p>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+
+        <!-- Company links -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <p class="footer-heading">Company</p>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources links -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <p class="footer-heading">Resources</p>
+          <ul class="footer-links">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Templates</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal links -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <p class="footer-heading">Legal</p>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider" />
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Certo Technologies, Inc. All rights reserved.</span>
+        <span>Made with ❤️ for great teams everywhere</span>
+      </div>
+
+    </div>
+  </footer>
+  <!-- ===================== FOOTER END ===================== -->
+
+
+  <!-- Back to Top Button -->
+  <a href="#hero" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </a>
+
+  <!-- Bootstrap 5 JS (CDN) — for navbar collapse toggle only -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
